@@ -1,0 +1,10 @@
+{
+  "id": "lowpoint-cash-cycle",
+  "name": "Lowpoint Cash Cycle",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "See how many days cash is stuck between paying suppliers and getting paid, how much cash that ties up, and what faster collection frees.",
+  "author": "Machine Bout",
+  "authorUrl": "https://github.com/machinebout",
+  "isDesktopOnly": false
+}
